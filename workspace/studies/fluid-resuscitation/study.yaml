@@ -1,5 +1,9 @@
 schema_version: 4
 name: fluid-resuscitation
+simulator:
+  package: viva-biogears
+  ref: '0.1.0'
+  registry: git
 title: Closed-loop fluid resuscitation (BioGears)
 investigation: biogears-hemorrhage
 created: '2026-11-16'

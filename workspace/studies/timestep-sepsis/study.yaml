@@ -1,5 +1,9 @@
 schema_version: 4
 name: timestep-sepsis
+simulator:
+  package: viva-biogears
+  ref: '0.1.0'
+  registry: git
 title: 'BioGears time step: accuracy and speed in a severe infection'
 investigation: biogears-timestep
 created: '2026-11-16'

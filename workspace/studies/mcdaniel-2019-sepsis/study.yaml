@@ -1,5 +1,9 @@
 schema_version: 4
 name: mcdaniel-2019-sepsis
+simulator:
+  package: viva-biogears
+  ref: '0.1.0'
+  registry: git
 title: Sepsis progression by infection severity (McDaniel et al. 2019, Figs 4-7)
 investigation: mcdaniel-2019
 created: '2026-11-03'
