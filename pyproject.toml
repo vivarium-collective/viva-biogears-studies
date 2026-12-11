@@ -14,10 +14,10 @@ dependencies = [
     # The simulator. Pinned to a plain git tag via [tool.uv.sources] below; the
     # tag == pyproject version == each study's `simulator.ref`.
     "viva-biogears",
-    # The framework: the CLI, dashboard, and build_core() composition the studies
-    # run on. (0.3.92 is the oldest workbench that resolves without the non-PyPI
-    # viva-basic-processes; see the simulator repo's history for why it is pinned.)
-    "vivarium-workbench==0.3.92",
+    # The framework (CLI, dashboard, build_core() composition) is NOT a core dep:
+    # an exact pin here left consumers that bring their own workbench unresolvable
+    # (test_packaging.py), and the library imports without it. It lives in the
+    # `workbench` extra below; publish installs it explicitly.
     "viva-superpowers>=0.24",
     "pyyaml>=6.0",
     # Test deps: the study criteria (workspace/studies/*/tests) and any top-level
