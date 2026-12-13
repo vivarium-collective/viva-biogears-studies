@@ -1,5 +1,6 @@
 schema_version: 2
 name: biogears
+avatar: assets/avatar.svg  # rail icon in the workbench
 created: "2026-11-03"
 plugin_version: 0.24.0
 package_path: viva_biogears
